@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "skills": [
+    {
+      "name": "mcq-website-design",
+      "version": "1.0",
+      "category": "web-ui",
+      "path": "skills/mcq-website-design",
+      "description": "Design and build high-craft MCQ question banks, focus practice modules, CBT exam simulators, and split-pane review interfaces with mobile-safe fixed viewports, light/dark theming, and uncluttered controls."
+    }
+  ]
+}
